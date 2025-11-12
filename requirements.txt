@@ -1,0 +1,9 @@
+﻿gymnasium
+pygame
+numpy
+tqdm
+imageio
+imageio_ffmpeg
+huggingface_hub
+python-dotenv
+pydantic
